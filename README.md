@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Ahmed Saeed! 👋
+I am a Cyber Security undergraduate currently studying at **FAST NUCES, Islamabad Campus**. 
 
-<!--
-**ahmsaeed0967/ahmsaeed0967** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Instead of claiming to be an expert developer, I prefer to call myself a **curious student** who is building a good foundation in computing under the hood.
+Building from the ground up.
 
-Here are some ideas to get you started:
+- 🔧 Data Structures & Algorithms (C++).
+- ⚙️ x86 Assembly — memory and CPU fundamentals (COAL).
+- 🔐 Learning Network Security basics.
+- 🤝 Actively Participating in local tech meetups.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 My Goal:
+To turn 
+> academic knowledge into practical implementation.
+> One clean repository at a time.
