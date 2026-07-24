@@ -13,3 +13,8 @@ Building from the ground up.
 To turn 
 > academic knowledge into practical implementation.
 > One clean repository at a time.
+
+
+Hands-on cybersecurity projects with full source code, organized in four tiers — Foundations (pre-beginner,
+first-time programmers), Beginner, Intermediate, and Advanced.
+ 🔗 https://github.com/CarterPerez-dev/Cybersecurity-Projects
