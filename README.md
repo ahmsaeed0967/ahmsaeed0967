@@ -15,7 +15,20 @@ I don't call myself an expert. I am a **curious student** who learns by making p
 
 **Used in my projects**
 
-`C` &nbsp;`C++` &nbsp;`x86 Assembly` &nbsp;`Python` &nbsp;`JavaScript` &nbsp;`TypeScript` &nbsp;`Linux` &nbsp;`Nmap` &nbsp;`Wireshark` &nbsp;`Git`
+`C` &nbsp;`C++` &nbsp;`x86 Assembly` &nbsp;`Python` &nbsp;`JavaScript` &nbsp;`TypeScript` &nbsp;`Linux` &nbsp;`Nmap` &nbsp;`Wireshark` &nbsp;`Zeek` &nbsp;`Wazuh` &nbsp;`Git`
+
+<br>
+
+## My internship
+
+**Protect Lab, FAST-NUCES Islamabad** (July 2026). I worked in the SOC and monitoring team, on a project that watches drone communication for attacks.
+
+<p align="center">
+<a href="https://cdn.jsdelivr.net/gh/ahmsaeed0967/UAV-SOC-Monitoring@main/docs/demo.mp4"><img src="assets/cards/uav-soc.svg" width="98.5%" alt="UAV SOC Monitoring: watches drone traffic and raises alerts when something looks wrong."></a>
+<br>
+<a href="https://cdn.jsdelivr.net/gh/ahmsaeed0967/UAV-SOC-Monitoring@main/docs/demo.mp4"><img src="assets/cards/watch.svg" width="24.2%" alt="Watch the UAV SOC Monitoring demo"></a>
+<a href="https://github.com/ahmsaeed0967/UAV-SOC-Monitoring"><img src="assets/cards/code.svg" width="24.2%" alt="View the UAV SOC Monitoring code"></a>
+</p>
 
 <br>
 
