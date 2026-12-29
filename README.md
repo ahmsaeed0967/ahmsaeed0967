@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Ahmed Saeed, Cyber Security student at FAST NUCES Islamabad" width="100%">
+<p><img src="assets/banner/top.webp" width="100%" align="top" alt="Ahmed Saeed, Cyber Security student at FAST NUCES Islamabad"><img src="assets/banner/left.webp" width="39.5%" align="top" alt=""><a href="https://www.linkedin.com/in/5heikh-ahmed-saeed"><img src="assets/banner/linkedin.webp" width="7%" align="top" alt="LinkedIn"></a><a href="https://wa.me/923155405737"><img src="assets/banner/whatsapp.webp" width="7%" align="top" alt="WhatsApp"></a><a href="mailto:i242005@isb.nu.edu.pk"><img src="assets/banner/email.webp" width="7%" align="top" alt="Email"></a><img src="assets/banner/right.webp" width="39.5%" align="top" alt=""><img src="assets/banner/bottom.webp" width="100%" align="top" alt=""></p>
 
 <br>
 
