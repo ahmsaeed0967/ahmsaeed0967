@@ -15,7 +15,7 @@ I don't call myself an expert. I am a **curious student** who learns by making p
 
 **Used in my projects**
 
-`C` &nbsp;`C++` &nbsp;`x86 Assembly` &nbsp;`Python` &nbsp;`JavaScript` &nbsp;`TypeScript` &nbsp;`Linux` &nbsp;`Nmap` &nbsp;`Wireshark` &nbsp;`Zeek` &nbsp;`Wazuh` &nbsp;`Git`
+`C` &nbsp;`C++` &nbsp;`x86 Assembly` &nbsp;`Python` &nbsp;`JavaScript` &nbsp;`TypeScript` &nbsp;`SQL` &nbsp;`Linux` &nbsp;`Nmap` &nbsp;`Wireshark` &nbsp;`Zeek` &nbsp;`Wazuh` &nbsp;`Git`
 
 <br>
 
@@ -35,6 +35,15 @@ I don't call myself an expert. I am a **curious student** who learns by making p
 ## My course projects
 
 Most of these were made with teammates. The previews play on their own. Click a card or **Watch demo** to see the full video.
+
+<p align="center">
+<a href="https://cdn.jsdelivr.net/gh/ahmsaeed0967/Smart-Car-Showroom@main/docs/demo.mp4"><img src="assets/cards/car-showroom.svg" width="98.5%" alt="Smart Car Showroom: runs a car showroom from the first inquiry to payment and service."></a>
+<br>
+<a href="https://cdn.jsdelivr.net/gh/ahmsaeed0967/Smart-Car-Showroom@main/docs/demo.mp4"><img src="assets/cards/watch.svg" width="24.2%" alt="Watch the Smart Car Showroom demo"></a>
+<a href="https://github.com/ahmsaeed0967/Smart-Car-Showroom"><img src="assets/cards/code.svg" width="24.2%" alt="View the Smart Car Showroom code"></a>
+</p>
+
+<br>
 
 <p align="center">
 <a href="https://cdn.jsdelivr.net/gh/ahmsaeed0967/sidechannelattack@main/docs/demo.mp4"><img src="assets/cards/timing-lab.svg" width="98.5%" alt="Timing Lab: Finds a secret PIN from response times, then stops the attack."></a>
