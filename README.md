@@ -1,36 +1,112 @@
-# Hi, I'm Ahmed Saeed! 👋
-I am a Cyber Security undergraduate currently studying at **FAST NUCES, Islamabad Campus**. 
+<img src="assets/banner.svg" alt="Ahmed Saeed, Cyber Security student at FAST NUCES Islamabad" width="100%">
+
+Hi! 👋 I am a Cyber Security undergraduate at **FAST NUCES, Islamabad Campus**.
 
 Instead of claiming to be an expert developer, I prefer to call myself a **curious student** who is building a good foundation in computing under the hood.
-Building from the ground up.
 
-- 🔧 Data Structures & Algorithms (C++).
-- ⚙️ x86 Assembly — memory and CPU fundamentals (COAL).
-- 🔐 Learning Network Security basics.
-- 🤝 Actively Participating in local tech meetups.
+### 🌱 What I am working on
 
-### 🎯 My Goal:
-To turn 
-> academic knowledge into practical implementation.
-> One clean repository at a time.
+- 🔧 Data Structures & Algorithms (C++)
+- ⚙️ x86 Assembly: memory and CPU fundamentals
+- 🔐 Network security basics
+- 🤝 Taking part in local tech meetups
 
-### 📂 Some of my course projects
+**Used in my projects:** `C` `C++` `x86 Assembly` `Python` `JavaScript` `TypeScript` `Linux` `Nmap` `Wireshark` `Git`
 
-| Project | What it is | Built with |
-|---|---|---|
-| [Timing Lab](https://github.com/ahmsaeed0967/sidechannelattack) | Web lab that shows how a timing attack finds a PIN, and how to stop it | Python, Flask |
-| [Network Scanning](https://github.com/ahmsaeed0967/Network-Scanning-and-Traffic-Analysis---Nmap-Wireshark) | Scanning a vulnerable lab machine and studying the traffic | Nmap, Wireshark |
-| [Mini CPU Scheduler](https://github.com/ahmsaeed0967/Mini-CPU-Scheduler) | FCFS, SJF, SRTF and Round Robin with threads | C, Linux |
-| [UniGrievance](https://github.com/ahmsaeed0967/UniGrievance-SCMS) | Complaint system for students and admins | JavaScript, Supabase |
-| [NoteNest](https://github.com/ahmsaeed0967/NoteNest) | Full-stack notes app | Next.js, MongoDB |
-| [Dizzy Walk](https://github.com/ahmsaeed0967/DizzyWalk-x86_2D-Low-Level-Maze-Engine) | 2D maze game | x86 Assembly |
-| [Cuphead-style game](https://github.com/ahmsaeed0967/Cuphead-Don-t-Deal-with-the-Devil) | Side-scrolling shooter | C++, SFML |
-| [Xonix](https://github.com/ahmsaeed0967/Xonix-Game_Prgramming-Fundamentals_CPP) | Classic area-capture game | C++, SFML |
+## 📂 My course projects
 
-Most of these were made with teammates as course work.
+Most of these were made with teammates. Click a picture to open the project, or watch the short demo.
+
+### Security
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ahmsaeed0967/sidechannelattack"><img src="assets/timing-lab.jpg" alt="Timing Lab screenshot" width="100%"></a>
+<br><b><a href="https://github.com/ahmsaeed0967/sidechannelattack">Timing Lab</a></b>
+<br>A web lab that shows how a timing attack finds a PIN, and how to stop it.
+<br><sub>Python, Flask · <a href="https://github.com/ahmsaeed0967/sidechannelattack/blob/main/docs/demo.mp4">Watch demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ahmsaeed0967/Network-Scanning-and-Traffic-Analysis---Nmap-Wireshark"><img src="assets/network-scanning.jpg" alt="Network Scanning screenshot" width="100%"></a>
+<br><b><a href="https://github.com/ahmsaeed0967/Network-Scanning-and-Traffic-Analysis---Nmap-Wireshark">Network Scanning</a></b>
+<br>Scanning a vulnerable lab machine and studying the traffic.
+<br><sub>Nmap, Wireshark · <a href="https://github.com/ahmsaeed0967/Network-Scanning-and-Traffic-Analysis---Nmap-Wireshark/blob/main/docs/demo.mp4">Watch demo</a></sub>
+</td>
+</tr>
+</table>
+
+### Systems and low level
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ahmsaeed0967/Mini-CPU-Scheduler"><img src="assets/cpu-scheduler.jpg" alt="Mini CPU Scheduler screenshot" width="100%"></a>
+<br><b><a href="https://github.com/ahmsaeed0967/Mini-CPU-Scheduler">Mini CPU Scheduler</a></b>
+<br>FCFS, SJF, SRTF and Round Robin with threads and pipes.
+<br><sub>C, Linux · <a href="https://github.com/ahmsaeed0967/Mini-CPU-Scheduler/blob/main/docs/demo.mp4">Watch demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ahmsaeed0967/DizzyWalk-x86_2D-Low-Level-Maze-Engine"><img src="assets/dizzy-walk.jpg" alt="Dizzy Walk screenshot" width="100%"></a>
+<br><b><a href="https://github.com/ahmsaeed0967/DizzyWalk-x86_2D-Low-Level-Maze-Engine">Dizzy Walk</a></b>
+<br>A 2D maze game that runs in the console.
+<br><sub>x86 Assembly · <a href="https://github.com/ahmsaeed0967/DizzyWalk-x86_2D-Low-Level-Maze-Engine/blob/main/docs/demo.mp4">Watch demo</a></sub>
+</td>
+</tr>
+</table>
+
+### Web apps
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ahmsaeed0967/NoteNest"><img src="assets/notenest.jpg" alt="NoteNest screenshot" width="100%"></a>
+<br><b><a href="https://github.com/ahmsaeed0967/NoteNest">NoteNest</a></b>
+<br>A notes app where a curator reviews notes before they go public.
+<br><sub>Next.js, MongoDB · <a href="https://github.com/ahmsaeed0967/NoteNest/blob/main/docs/demo.mp4">Watch demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ahmsaeed0967/UniGrievance-SCMS"><img src="assets/unigrievance.jpg" alt="UniGrievance screenshot" width="100%"></a>
+<br><b><a href="https://github.com/ahmsaeed0967/UniGrievance-SCMS">UniGrievance</a></b>
+<br>A complaint system for students and admins.
+<br><sub>JavaScript, Supabase · <a href="https://github.com/ahmsaeed0967/UniGrievance-SCMS/blob/main/docs/demo.mp4">Watch demo</a></sub>
+</td>
+</tr>
+</table>
+
+### C++ projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ahmsaeed0967/Airline-Reservation-System-CPP-Data_Structures"><img src="assets/airline.jpg" alt="Airline Reservation screenshot" width="100%"></a>
+<br><b><a href="https://github.com/ahmsaeed0967/Airline-Reservation-System-CPP-Data_Structures">Airline Reservation</a></b>
+<br>Finds flight routes between two cities with graphs and DFS.
+<br><sub>C++ · <a href="https://github.com/ahmsaeed0967/Airline-Reservation-System-CPP-Data_Structures/blob/main/docs/demo.mp4">Watch demo</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ahmsaeed0967/Cuphead-Don-t-Deal-with-the-Devil"><img src="assets/cuphead.jpg" alt="Cuphead-style game screenshot" width="100%"></a>
+<br><b><a href="https://github.com/ahmsaeed0967/Cuphead-Don-t-Deal-with-the-Devil">Cuphead-style game</a></b>
+<br>A side-scrolling shooter made to practise OOP.
+<br><sub>C++, SFML · <a href="https://github.com/ahmsaeed0967/Cuphead-Don-t-Deal-with-the-Devil/blob/main/docs/demo.mp4">Watch demo</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ahmsaeed0967/Xonix-Game_Prgramming-Fundamentals_CPP"><img src="assets/xonix.jpg" alt="Xonix screenshot" width="100%"></a>
+<br><b><a href="https://github.com/ahmsaeed0967/Xonix-Game_Prgramming-Fundamentals_CPP">Xonix</a></b>
+<br>The classic area-capture game, for one or two players.
+<br><sub>C++, SFML · <a href="https://github.com/ahmsaeed0967/Xonix-Game_Prgramming-Fundamentals_CPP/blob/main/docs/demo.mp4">Watch demo</a></sub>
+</td>
+</tr>
+</table>
+
+### 🎯 My goal
+
+> To turn academic knowledge into practical implementation, one clean repository at a time.
 
 ### 📚 A resource I am learning from
+
 [Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) by CarterPerez-dev: hands-on security projects from beginner to advanced level.
 
 ### 📫 Contact
+
 [LinkedIn](https://www.linkedin.com/in/5heikh-ahmed-saeed)
