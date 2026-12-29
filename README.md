@@ -15,89 +15,54 @@ I don't call myself an expert. I am a **curious student** who learns by making p
 
 ## 📂 My course projects
 
-Most of these were made with teammates. Click a picture to open the project, or watch the short demo.
+Most of these were made with teammates. The previews play on their own. Click a card or **Watch demo** to see the full video.
 
-### Security
+<p align="center">
+<a href="https://github.com/ahmsaeed0967/sidechannelattack/blob/main/docs/demo.mp4"><img src="assets/cards/timing-lab.svg" width="98.5%" alt="Timing Lab: Finds a secret PIN from response times, then stops the attack."></a>
+<br>
+<a href="https://github.com/ahmsaeed0967/sidechannelattack/blob/main/docs/demo.mp4"><img src="assets/cards/watch.svg" width="24.2%" alt="Watch the Timing Lab demo"></a>
+<a href="https://github.com/ahmsaeed0967/sidechannelattack"><img src="assets/cards/code.svg" width="24.2%" alt="View the Timing Lab code"></a>
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ahmsaeed0967/sidechannelattack"><img src="assets/timing-lab.jpg" alt="Timing Lab screenshot" width="100%"></a>
-<br><b><a href="https://github.com/ahmsaeed0967/sidechannelattack">Timing Lab</a></b>
-<br>A web lab that shows how a timing attack finds a PIN, and how to stop it.
-<br><sub>Python, Flask · <a href="https://github.com/ahmsaeed0967/sidechannelattack/blob/main/docs/demo.mp4">Watch demo</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/ahmsaeed0967/Network-Scanning-and-Traffic-Analysis---Nmap-Wireshark"><img src="assets/network-scanning.jpg" alt="Network Scanning screenshot" width="100%"></a>
-<br><b><a href="https://github.com/ahmsaeed0967/Network-Scanning-and-Traffic-Analysis---Nmap-Wireshark">Network Scanning</a></b>
-<br>Scanning a vulnerable lab machine and studying the traffic.
-<br><sub>Nmap, Wireshark · <a href="https://github.com/ahmsaeed0967/Network-Scanning-and-Traffic-Analysis---Nmap-Wireshark/blob/main/docs/demo.mp4">Watch demo</a></sub>
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/ahmsaeed0967/Network-Scanning-and-Traffic-Analysis---Nmap-Wireshark/blob/main/docs/demo.mp4"><img src="assets/cards/network-scanning.svg" width="49%" alt="Network Scanning: Scanning a lab machine and reading its traffic."></a>
+<a href="https://github.com/ahmsaeed0967/Mini-CPU-Scheduler/blob/main/docs/demo.mp4"><img src="assets/cards/cpu-scheduler.svg" width="49%" alt="Mini CPU Scheduler: Four scheduling algorithms with real threads."></a>
+<br>
+<a href="https://github.com/ahmsaeed0967/Network-Scanning-and-Traffic-Analysis---Nmap-Wireshark/blob/main/docs/demo.mp4"><img src="assets/cards/watch.svg" width="24.2%" alt="Watch the Network Scanning demo"></a>
+<a href="https://github.com/ahmsaeed0967/Network-Scanning-and-Traffic-Analysis---Nmap-Wireshark"><img src="assets/cards/code.svg" width="24.2%" alt="View the Network Scanning code"></a>
+<a href="https://github.com/ahmsaeed0967/Mini-CPU-Scheduler/blob/main/docs/demo.mp4"><img src="assets/cards/watch.svg" width="24.2%" alt="Watch the Mini CPU Scheduler demo"></a>
+<a href="https://github.com/ahmsaeed0967/Mini-CPU-Scheduler"><img src="assets/cards/code.svg" width="24.2%" alt="View the Mini CPU Scheduler code"></a>
+</p>
 
-### Systems and low level
+<p align="center">
+<a href="https://github.com/ahmsaeed0967/DizzyWalk-x86_2D-Low-Level-Maze-Engine/blob/main/docs/demo.mp4"><img src="assets/cards/dizzy-walk.svg" width="49%" alt="Dizzy Walk: A console maze game in low-level code."></a>
+<a href="https://github.com/ahmsaeed0967/NoteNest/blob/main/docs/demo.mp4"><img src="assets/cards/notenest.svg" width="49%" alt="NoteNest: A notes app with a review step before publishing."></a>
+<br>
+<a href="https://github.com/ahmsaeed0967/DizzyWalk-x86_2D-Low-Level-Maze-Engine/blob/main/docs/demo.mp4"><img src="assets/cards/watch.svg" width="24.2%" alt="Watch the Dizzy Walk demo"></a>
+<a href="https://github.com/ahmsaeed0967/DizzyWalk-x86_2D-Low-Level-Maze-Engine"><img src="assets/cards/code.svg" width="24.2%" alt="View the Dizzy Walk code"></a>
+<a href="https://github.com/ahmsaeed0967/NoteNest/blob/main/docs/demo.mp4"><img src="assets/cards/watch.svg" width="24.2%" alt="Watch the NoteNest demo"></a>
+<a href="https://github.com/ahmsaeed0967/NoteNest"><img src="assets/cards/code.svg" width="24.2%" alt="View the NoteNest code"></a>
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ahmsaeed0967/Mini-CPU-Scheduler"><img src="assets/cpu-scheduler.jpg" alt="Mini CPU Scheduler screenshot" width="100%"></a>
-<br><b><a href="https://github.com/ahmsaeed0967/Mini-CPU-Scheduler">Mini CPU Scheduler</a></b>
-<br>FCFS, SJF, SRTF and Round Robin with threads and pipes.
-<br><sub>C, Linux · <a href="https://github.com/ahmsaeed0967/Mini-CPU-Scheduler/blob/main/docs/demo.mp4">Watch demo</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/ahmsaeed0967/DizzyWalk-x86_2D-Low-Level-Maze-Engine"><img src="assets/dizzy-walk.jpg" alt="Dizzy Walk screenshot" width="100%"></a>
-<br><b><a href="https://github.com/ahmsaeed0967/DizzyWalk-x86_2D-Low-Level-Maze-Engine">Dizzy Walk</a></b>
-<br>A 2D maze game that runs in the console.
-<br><sub>x86 Assembly · <a href="https://github.com/ahmsaeed0967/DizzyWalk-x86_2D-Low-Level-Maze-Engine/blob/main/docs/demo.mp4">Watch demo</a></sub>
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/ahmsaeed0967/UniGrievance-SCMS/blob/main/docs/demo.mp4"><img src="assets/cards/unigrievance.svg" width="49%" alt="UniGrievance: A complaint system for students and admins."></a>
+<a href="https://github.com/ahmsaeed0967/Airline-Reservation-System-CPP-Data_Structures/blob/main/docs/demo.mp4"><img src="assets/cards/airline.svg" width="49%" alt="Airline Reservation: Finds flight routes between cities with graphs."></a>
+<br>
+<a href="https://github.com/ahmsaeed0967/UniGrievance-SCMS/blob/main/docs/demo.mp4"><img src="assets/cards/watch.svg" width="24.2%" alt="Watch the UniGrievance demo"></a>
+<a href="https://github.com/ahmsaeed0967/UniGrievance-SCMS"><img src="assets/cards/code.svg" width="24.2%" alt="View the UniGrievance code"></a>
+<a href="https://github.com/ahmsaeed0967/Airline-Reservation-System-CPP-Data_Structures/blob/main/docs/demo.mp4"><img src="assets/cards/watch.svg" width="24.2%" alt="Watch the Airline Reservation demo"></a>
+<a href="https://github.com/ahmsaeed0967/Airline-Reservation-System-CPP-Data_Structures"><img src="assets/cards/code.svg" width="24.2%" alt="View the Airline Reservation code"></a>
+</p>
 
-### Web apps
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ahmsaeed0967/NoteNest"><img src="assets/notenest.jpg" alt="NoteNest screenshot" width="100%"></a>
-<br><b><a href="https://github.com/ahmsaeed0967/NoteNest">NoteNest</a></b>
-<br>A notes app where a curator reviews notes before they go public.
-<br><sub>Next.js, MongoDB · <a href="https://github.com/ahmsaeed0967/NoteNest/blob/main/docs/demo.mp4">Watch demo</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/ahmsaeed0967/UniGrievance-SCMS"><img src="assets/unigrievance.jpg" alt="UniGrievance screenshot" width="100%"></a>
-<br><b><a href="https://github.com/ahmsaeed0967/UniGrievance-SCMS">UniGrievance</a></b>
-<br>A complaint system for students and admins.
-<br><sub>JavaScript, Supabase · <a href="https://github.com/ahmsaeed0967/UniGrievance-SCMS/blob/main/docs/demo.mp4">Watch demo</a></sub>
-</td>
-</tr>
-</table>
-
-### C++ projects
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/ahmsaeed0967/Airline-Reservation-System-CPP-Data_Structures"><img src="assets/airline.jpg" alt="Airline Reservation screenshot" width="100%"></a>
-<br><b><a href="https://github.com/ahmsaeed0967/Airline-Reservation-System-CPP-Data_Structures">Airline Reservation</a></b>
-<br>Finds flight routes between two cities with graphs and DFS.
-<br><sub>C++ · <a href="https://github.com/ahmsaeed0967/Airline-Reservation-System-CPP-Data_Structures/blob/main/docs/demo.mp4">Watch demo</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/ahmsaeed0967/Cuphead-Don-t-Deal-with-the-Devil"><img src="assets/cuphead.jpg" alt="Cuphead-style game screenshot" width="100%"></a>
-<br><b><a href="https://github.com/ahmsaeed0967/Cuphead-Don-t-Deal-with-the-Devil">Cuphead-style game</a></b>
-<br>A side-scrolling shooter made to practise OOP.
-<br><sub>C++, SFML · <a href="https://github.com/ahmsaeed0967/Cuphead-Don-t-Deal-with-the-Devil/blob/main/docs/demo.mp4">Watch demo</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/ahmsaeed0967/Xonix-Game_Prgramming-Fundamentals_CPP"><img src="assets/xonix.jpg" alt="Xonix screenshot" width="100%"></a>
-<br><b><a href="https://github.com/ahmsaeed0967/Xonix-Game_Prgramming-Fundamentals_CPP">Xonix</a></b>
-<br>The classic area-capture game, for one or two players.
-<br><sub>C++, SFML · <a href="https://github.com/ahmsaeed0967/Xonix-Game_Prgramming-Fundamentals_CPP/blob/main/docs/demo.mp4">Watch demo</a></sub>
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/ahmsaeed0967/Cuphead-Don-t-Deal-with-the-Devil/blob/main/docs/demo.mp4"><img src="assets/cards/cuphead.svg" width="49%" alt="Cuphead-style Game: A side-scrolling shooter made to practise OOP."></a>
+<a href="https://github.com/ahmsaeed0967/Xonix-Game_Prgramming-Fundamentals_CPP/blob/main/docs/demo.mp4"><img src="assets/cards/xonix.svg" width="49%" alt="Xonix: The classic area-capture game, one or two players."></a>
+<br>
+<a href="https://github.com/ahmsaeed0967/Cuphead-Don-t-Deal-with-the-Devil/blob/main/docs/demo.mp4"><img src="assets/cards/watch.svg" width="24.2%" alt="Watch the Cuphead-style Game demo"></a>
+<a href="https://github.com/ahmsaeed0967/Cuphead-Don-t-Deal-with-the-Devil"><img src="assets/cards/code.svg" width="24.2%" alt="View the Cuphead-style Game code"></a>
+<a href="https://github.com/ahmsaeed0967/Xonix-Game_Prgramming-Fundamentals_CPP/blob/main/docs/demo.mp4"><img src="assets/cards/watch.svg" width="24.2%" alt="Watch the Xonix demo"></a>
+<a href="https://github.com/ahmsaeed0967/Xonix-Game_Prgramming-Fundamentals_CPP"><img src="assets/cards/code.svg" width="24.2%" alt="View the Xonix code"></a>
+</p>
 
 ### 🎯 My goal
 
