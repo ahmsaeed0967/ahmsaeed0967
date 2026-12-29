@@ -1,15 +1,15 @@
 <img src="assets/banner.svg" alt="Ahmed Saeed, Cyber Security student at FAST NUCES Islamabad" width="100%">
 
-Hi! 👋 I am a Cyber Security undergraduate at **FAST NUCES, Islamabad Campus**.
+### 👋 About me
 
-Instead of claiming to be an expert developer, I prefer to call myself a **curious student** who is building a good foundation in computing under the hood.
+I am a Cyber Security undergraduate at **FAST NUCES, Islamabad Campus**. I like to understand how things work under the hood, and then build something small to test what I understood.
 
-### 🌱 What I am working on
+I don't call myself an expert. I am a **curious student** who learns by making projects, breaking them and fixing them again. Security is the field I want to grow in, and I enjoy programming along the way.
 
-- 🔧 Data Structures & Algorithms (C++)
-- ⚙️ x86 Assembly: memory and CPU fundamentals
-- 🔐 Network security basics
-- 🤝 Taking part in local tech meetups
+- 🔐 Interested in how systems are attacked and how to protect them
+- 🛠️ I learn best by building, mostly in small teams
+- 🤝 I like local tech meetups and meeting people from the field
+- 💬 Always happy to get feedback on my work
 
 **Used in my projects:** `C` `C++` `x86 Assembly` `Python` `JavaScript` `TypeScript` `Linux` `Nmap` `Wireshark` `Git`
 

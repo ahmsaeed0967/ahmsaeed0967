@@ -6,5 +6,5 @@
 <text x="66" y="226" font-size="21" fill="#5ecbb0">Building from the ground up.</text></g>
 <g transform="translate(770 56)"><rect width="366" height="188" rx="12" fill="#08121f" stroke="#2a4a66"/>
 <circle cx="22" cy="21" r="5" fill="#e06c5f"/><circle cx="40" cy="21" r="5" fill="#e0b25f"/><circle cx="58" cy="21" r="5" fill="#5ecb8a"/>
-<g font-family="Consolas,Menlo,monospace" font-size="17" fill="#cfe3f3"><text x="22" y="66"><tspan fill="#5ecbb0">$</tspan> whoami</text><text x="22" y="92" fill="#8fb0cc">curious student</text><text x="22" y="128"><tspan fill="#5ecbb0">$</tspan> ls learning/</text><text x="22" y="154" fill="#8fb0cc">c++  assembly  linux  networks</text></g></g>
+<g font-family="Consolas,Menlo,monospace" font-size="17" fill="#cfe3f3"><text x="22" y="66"><tspan fill="#5ecbb0">$</tspan> whoami</text><text x="22" y="92" fill="#8fb0cc">curious student</text><text x="22" y="128"><tspan fill="#5ecbb0">$</tspan> cat motto.txt</text><text x="22" y="154" fill="#8fb0cc">learn, build, break, fix, repeat</text></g></g>
 </svg>
